@@ -1,0 +1,136 @@
+@import 'reset-css';
+
+.main {
+  padding: 1.5rem 1rem 1rem;
+}
+.main h4 {
+  font-size: calc(1.275rem + 0.3vw);
+}
+.main code {
+  color: #d63384;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+.records-section {
+  margin-top: 1.5rem;
+}
+.records-summary {
+  font-weight: 600;
+}
+.records-json {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  max-height: 320px;
+  overflow: auto;
+  font-size: 12px;
+}
+.detection-section {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 1px solid #f0c36d;
+  background: #fff7d6;
+  border-radius: 6px;
+}
+.detection-block + .detection-block {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #f0c36d;
+}
+.duplicates-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.duplicates-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.duplicate-item {
+  padding: 0.35rem 0.5rem;
+  background: #ffe99a;
+  border: 1px solid #f0c36d;
+  border-radius: 4px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  font-size: 12px;
+}
+.duplicate-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.duplicate-key {
+  font-weight: 600;
+}
+.duplicate-count {
+  color: #8a6d00;
+}
+.duplicate-rows {
+  color: #5c4b00;
+  font-size: 11px;
+}
+.no-duplicates {
+  font-size: 12px;
+  color: #665c2f;
+}
+.empty-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.empty-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.empty-list.single-line {
+  display: block;
+}
+.empty-item {
+  padding: 0.35rem 0.5rem;
+  background: #ffe6e6;
+  border: 1px solid #ff9b9b;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 12px;
+}
+.empty-field {
+  font-weight: 600;
+  color: #b30000;
+}
+.empty-rows {
+  color: #8a0f0f;
+  font-size: 11px;
+}
+.no-empty {
+  font-size: 12px;
+  color: #8a0f0f;
+}
+.override-confirm {
+  margin-top: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #b30000;
+  font-size: 12px;
+}
+.override-confirm input {
+  width: 14px;
+  height: 14px;
+}
